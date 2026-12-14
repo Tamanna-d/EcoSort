@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoSort | Smart Waste Classification</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">♻ EcoSort</div>
+        <span class="tagline">Small actions. Cleaner planet.</span>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p class="eyebrow">SMART WASTE MANAGEMENT</p>
+
+            <h1>Don't guess.<br>Sort it right.</h1>
+
+            <p class="description">
+                Identify your waste category and discover
+                how to dispose of it responsibly.
+            </p>
+        </section>
+
+        <section class="scanner">
+
+            <div class="scanner-icon">🌱</div>
+
+            <h2>What are you throwing away?</h2>
+
+            <p>Enter the name of an item below.</p>
+
+            <div class="search-area">
+
+                <input
+                    type="text"
+                    id="itemInput"
+                    placeholder="e.g. plastic bottle..."
+                >
+
+                <button id="classifyButton">
+                    Identify
+                </button>
+
+            </div>
+
+            <p id="errorMessage"></p>
+
+            <div id="result" class="result hidden">
+
+                <div id="resultIcon" class="result-icon"></div>
+
+                <h3 id="resultCategory"></h3>
+
+                <p id="resultItem"></p>
+
+                <div class="disposal">
+                    <strong>♻ Disposal guidance</strong>
+                    <p id="resultDisposal"></p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="categories">
+
+            <h2>Our waste categories</h2>
+
+            <div class="category-grid">
+
+                <div class="category-card">🧴<p>Plastic</p></div>
+                <div class="category-card">📄<p>Paper</p></div>
+                <div class="category-card">🥫<p>Metal</p></div>
+                <div class="category-card">🍾<p>Glass</p></div>
+                <div class="category-card">🍌<p>Organic</p></div>
+                <div class="category-card">🔋<p>E-waste</p></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>EcoSort © 2026 | Building a sustainable future.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
